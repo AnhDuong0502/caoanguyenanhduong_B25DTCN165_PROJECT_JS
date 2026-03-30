@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: #F3F4F6;
+    font-family: Arial, sans-serif;
+}
+
+
+.outside{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+    background: linear-gradient(to right, #4F46E5, #4338CA);
+    color: white;
+    font-size: 14px;
+}
+
+.inside{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.inside select{
+    background: transparent;
+    border: none;
+    color: white;
+}
+
+
+.container{
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+
+.top{
+    background: linear-gradient(to right, #5B5AE6, #4F46E5);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.mid{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.mid h1{
+    text-align: center;
+    color: #4F46E5;
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+
+.card{
+    background: #fff;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    width: 720px;
+  
+    
+}
+
+
+.card-top{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-top input{
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.card-top button{
+    padding: 8px 14px;
+    background: #3B82F6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+.card-top-three{
+    text-align: center;
+}
+
+.card-top-three h2{
+    color: #22C55E;
+}
+
+.form-management{
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.form-management input{
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.btn-add{
+    background: #22C55E;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+
+.item{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 5px;
+    border-bottom: 1px solid #E5E7EB;
+    font-size: 14px;
+}
+
+.item:last-child{
+    border-bottom: none;
+}
+
+.btn-edit{
+    color: #3B82F6;
+    background: none;
+    border: none;
+}
+
+.btn-delete{
+    color: #EF4444;
+    background: none;
+    border: none;
+}
+
+
+.search{
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.search input{
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.pagination{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.pagination button{
+    padding: 5px 10px;
+    border: 1px solid #ddd;
+    background: white;
+}
+
+.pagination .active{
+    background: #3B82F6;
+    color: white;
+}
+
+
+.card-overated{
+    background: #fff;
+    color: red;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    width: 720px;
+}
+
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td{
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+
+.footer{
+    width: 100%;
+    background: linear-gradient(to right, #4F46E5, #4338CA);
+    color: white;
+    
+    padding: 12px 0;
+    margin-top: 20px;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

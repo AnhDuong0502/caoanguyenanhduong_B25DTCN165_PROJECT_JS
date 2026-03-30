@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+       width: 100%;
+    height:100vh ;
+    background-color: #F3F4F6;
+    display: flex;
+     align-items: center;
+    justify-content: center;
+}
+h2{
+    text-align: center;
+    margin: 20px;
+}
+.container-content{
+    border-radius:10px ;
+    width: 448px;
+    min-height: 342px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+  
+   
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    height:214px;
+    flex: 0.5;
+    /*  chiếm hết không gian còn lại */
+}
+form input{
+    width: 90%;
+    height: 40px;
+    margin: 0 auto;
+    border-radius: 5px;
+    border: 1px solid #E5E7EB;
+    opacity: 0.5;
+}
+form a{
+    width: 90%;
+    height: 40px;
+    margin: 0 auto;
+    background-color: #4F46E5;
+    color: white;
+     border-radius: 5px;
+     border: 1px solid #E5E7EB;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   text-decoration:  none;
+}
+.footer{
+    
+    margin: 0 auto;
+    display: flex;
+     gap:  5px;
+    
+}
